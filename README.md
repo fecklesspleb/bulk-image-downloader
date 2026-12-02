@@ -1,4 +1,4 @@
-# bulk-image-downloader
+# Bulk Image Downloader: Download Images from URLs
 
 **Bulk download images from a URL list with Python**, from a text file or a CSV. One file, standard library only, no browser and no API keys.
 
@@ -109,4 +109,6 @@ Download images you have the right to use: your own site, openly licensed media,
 
 MIT. See [LICENSE](LICENSE). This code and README were written with AI assistance. Not affiliated with any of the sites named. Author: fecklesspleb.
 
-Hosted version (bills your own Apify account): the Apify Actor [bulk-image-downloader](https://apify.com/fecklesspleb/bulk-image-downloader).
+## Hosted version on Apify
+
+Disclosure: I (fecklesspleb) built and sell usage of the Apify Actor [Bulk Image Downloader: Download Images from URLs](https://apify.com/fecklesspleb/bulk-image-downloader). It takes web page URLs and direct image URLs. For a page it reads the HTML (`img`, `srcset`, lazy-load attributes, `og:image`), and each saved file comes with a download link, size, width, height, alt text and SHA-256. It can also pick up PDFs, CSVs or ZIP files that a page links to. It reads the pages you list and does not crawl a whole site. Price: $0.001 per file saved ($1 per 1,000); duplicates, filtered and failed files are free, plus $0.00005 per run start. This script is separate and free, and only downloads URLs you already have.
